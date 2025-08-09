@@ -1,5 +1,3 @@
-
-
 import React from "react";
 import Navbar from "./Navbar";
 import WrapButton from "@/components/ui/wrap-button";
@@ -9,7 +7,6 @@ import GalleryHighlights from "./Gallery";
 import MaskedDivs from "./MaskedDivs";
 import BlurGallery from "./BlurGallery";
 import CustomFeedbackForm from "./Signup";
-
 
 const Home = () => {
   const images = [
@@ -54,12 +51,11 @@ const Home = () => {
           </ImageCursorTrail>
         </div>
       </div>
-      <NewArrivals/>
-      <GalleryHighlights/>
-      <MaskedDivs/>
-      <BlurGallery/>
-      <CustomFeedbackForm/>
-      
+      <NewArrivals />
+      <GalleryHighlights />
+      <MaskedDivs />
+      <BlurGallery />
+      <CustomFeedbackForm />
     </>
   );
 };
